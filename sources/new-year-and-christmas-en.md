@@ -1,0 +1,80 @@
+# The Surprising History of Christmas and New Year Traditions
+
+Sources and licences for the English edition of Absolutely Fascinating. The bibliography includes translations of reference titles for English-speaking readers; original documents are retained where relevant. Shot and cue numbers refer to this English edition.
+
+## Historical and scholarly references
+
+- An Ordinance for Abolishing of Festivals, 8 June 1647 · Parliament of England, Acts and Ordinances of the Interregnum (Firth and Rait, 1911), p. 954 · [Source](https://www.british-history.ac.uk/no-series/acts-ordinances-interregnum/p954)
+- Penalty for Keeping Christmas, Massachusetts Bay Colony, 11 May 1659 (primary document text) · Records of the General Court; Massachusetts Foundation for the Humanities · [Source](https://www.massmoments.org/moment-details/christmas-celebration-outlawed.html)
+- Robert L. May, Rudolph the Red-Nosed Reindeer (1939): archival collection and origins · Dartmouth College, Rauner Library · [Source](https://home.dartmouth.edu/news/2011/12/rudolph-red-nosed-reindeer-shines-dartmouth)
+- The Russian Christmas Tree: History, Mythology and Literature (2002; original in Russian) · Elena Dushechkina (bibliographic record) · [Source](https://search.rsl.ru/ru/record/01001855683)
+- From the History of the Russian Christmas Tree (1920s–1930s), Zhivaya Starina, 2002, no. 4, pp. 9–11 (original in Russian) · Elena Dushechkina · [Source](https://inslav.ru/sites/default/files/zhs-2002-4.pdf)
+- Pavlo Postyshev: biography, the Holodomor and the return of the New Year tree (original in Ukrainian) · Ukrainian Institute of National Memory · [Source](https://old.uinp.gov.ua/news/yaki-nazvi-vulits-mayut-zniknuti-z-mapi-ukraini)
+- Patent No. 412, 15 November 1844: history of the metal champagne cork plate (original in French) · Adolphe Jacquesson; INPI · [Source](https://pibd.inpi.fr/article/champagne)
+- Segeda: the city and its conflict with Rome (153 BCE; original in Spanish) · Ministry of Culture, Spain · [Source](https://tesauros.cultura.gob.es/tesauros/toponimiahistorica/1211486.html)
+- Segeda I, Segeda II and the Camp: archaeological evidence (original in Spanish) · Government of Aragon · [Source](https://patrimonioculturaldearagon.es/patrimonio/segeda-i-segeda-ii-y-el-campamento/)
+- Inter Gravissimas, Pope Gregory XIII’s bull of 1582: historical context and early printed edition · Library of Congress · [Source](https://blogs.loc.gov/law/2013/01/inter-gravissimas-or-why-the-pope-is-never-late-for-tea/)
+- Calendar (New Style) Act 1750 · Parliament of Great Britain · [Source](https://www.legislation.gov.uk/apgb/Geo2/24/23)
+- A Visit from St. Nicholas: reprint of the poem first published in 1823 · Library of Congress · [Source](https://www.loc.gov/item/rbpe.11804300/)
+- A Visit from Santa: the history of Saint Nicholas and Santa Claus imagery · Library of Congress · [Source](https://blogs.loc.gov/loc/2020/12/a-visit-from-santa-who-you-might-not-recognize/)
+- NYE History & Times Square Ball · Times Square Alliance · [Source](https://www.timessquarenyc.org/nye/nye-history-times-square-ball)
+- Mykola Leontovych, composer of Shchedryk (original in Ukrainian) · Ukrainian Institute of National Memory · [Source](https://uinp.gov.ua/istorychnyy-kalendar/gruden/13/1877-narodyvsya-mykola-leontovych)
+- Shchedryk at Carnegie Hall, 5 October 1922 · Ukrainian Institute · [Source](https://insight.ui.org.ua/programmes-and-projects/carol-of-the-bells)
+- The Chorus in the New World: the Ukrainian National Chorus tour · Ukrainian History and Education Center · [Source](https://www.ukrhec.org/online-exhibitions/story-behind-carol-bells/chorus-new-world)
+
+## Maps and geographic data
+
+- Natural Earth 1:50m Physical Vectors (land, lakes, rivers/lake centerlines) · Natural Earth Contributors · Public Domain · [Source](https://www.naturalearthdata.com/downloads/50m-physical-vectors/) · [Licence terms](https://www.naturalearthdata.com/about/terms-of-use/)
+- Natural Earth 1:50m Shaded Relief · Natural Earth / Tom Patterson · Public Domain · [Source](https://www.naturalearthdata.com/downloads/50m-raster-data/50m-shaded-relief/) · [Licence terms](https://www.naturalearthdata.com/about/terms-of-use/)
+- Natural Earth II with Shaded Relief and Water (1:50m) · Natural Earth / Tom Patterson · Public Domain · [Source](https://www.naturalearthdata.com/downloads/50m-raster-data/50m-natural-earth-2/) · [Licence terms](https://www.naturalearthdata.com/about/terms-of-use/)
+
+## Images and footage
+
+- Ruins of Babylon, Mesopotamia, Iraq.jpg · Osama Shukir Muhammed Amin FRCP(Glasg) · CC BY-SA 4.0 · [Source](https://commons.wikimedia.org/wiki/File:Ruins_of_Babylon%2C_Mesopotamia%2C_Iraq.jpg) · [Licence terms](https://creativecommons.org/licenses/by-sa/4.0) · Adapted for the documentary · Attribution: Ruins of Babylon, Mesopotamia, Iraq.jpg — Osama Shukir Muhammed Amin FRCP(Glasg) — https://commons.wikimedia.org/wiki/File:Ruins\_of\_Babylon%2C\_Mesopotamia%2C\_Iraq.jpg — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0. Cropped and/or animated for this documentary. This adaptation remains subject to the indicated ShareAlike licence. · Shots or cues: 0027
+- Cuneiform prism describing the restoration of Babylon by Esarhaddon, stamped with Assyrian hieroglyphic inscription (86.11.283) · The Metropolitan Museum of Art · CC0 · [Source](https://www.metmuseum.org/art/collection/search/321907) · [Licence terms](https://creativecommons.org/publicdomain/zero/1.0/) · Adapted for the documentary · Shots or cues: 0030
+- Lentoid Bottle ("New Year's Bottle") inscribed for the God's Father Amenhotep, son of the God's Father Iufaa MET MMA30.8.214.jpg · Author not provided · CC0 · [Source](https://www.metmuseum.org/art/collection/search/550895) · [Licence terms](http://creativecommons.org/publicdomain/zero/1.0/deed.en) · Adapted for the documentary · Shots or cues: 0068, 0069, 0070
+- Fasti Antiates Maiores (14786905184).jpg · Amphipolis · CC BY-SA 2.0 · [Source](https://commons.wikimedia.org/wiki/File:Fasti_Antiates_Maiores_%2814786905184%29.jpg) · [Licence terms](https://creativecommons.org/licenses/by-sa/2.0) · Adapted for the documentary · Attribution: Fasti Antiates Maiores (14786905184).jpg — Amphipolis — https://commons.wikimedia.org/wiki/File:Fasti\_Antiates\_Maiores\_(14786905184).jpg — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0. Cropped and/or animated for this documentary. This adaptation remains subject to the indicated ShareAlike licence. · Shots or cues: 0130
+- Janus-Vatican.JPG · Fubar Obfusco · Public domain · [Source](https://commons.wikimedia.org/wiki/File:Janus-Vatican.JPG) · Adapted for the documentary · Shots or cues: 0133
+- Chronography of 354 Mensis December.png · Philocalus (composition of 354 CE); unknown 17th-century copyist · Public domain · [Source](https://commons.wikimedia.org/wiki/File:Chronography_of_354_Mensis_December.png) · [Licence terms](https://creativecommons.org/publicdomain/mark/1.0/) · Adapted for the documentary · Shots or cues: 0171, 0172
+- Johnchrysostom.jpg · Author not provided · Public domain · [Source](https://commons.wikimedia.org/wiki/File:Johnchrysostom.jpg) · Adapted for the documentary · Shots or cues: 0210
+- Absolute Strasbourg 1644 Merian 01.jpg · Jonathan M (after Matthäus Merian, 1644) · CC BY-SA 3.0 · [Source](https://commons.wikimedia.org/wiki/File:Absolute_Strasbourg_1644_Merian_01.jpg) · [Licence terms](https://creativecommons.org/licenses/by-sa/3.0) · Adapted for the documentary · Attribution: Absolute Strasbourg 1644 Merian 01.jpg — Jonathan M (after Matthäus Merian, 1644) — https://commons.wikimedia.org/wiki/File:Absolute\_Strasbourg\_1644\_Merian\_01.jpg — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0. Cropped and/or animated for this documentary. This adaptation remains subject to the indicated ShareAlike licence. · Shots or cues: 0267
+- Firstchristmascard.jpg · John Callcott Horsley (commissioned by Sir Henry Cole in 1843; catalogue author not provided) · Public domain · [Source](https://commons.wikimedia.org/wiki/File:Firstchristmascard.jpg) · Adapted for the documentary · Shots or cues: 0292
+- Victoria and Albert Christmas Tree.png · Joseph Lionel Williams · Public domain · [Source](https://commons.wikimedia.org/wiki/File:Victoria_and_Albert_Christmas_Tree.png) · Adapted for the documentary · Shots or cues: 0300
+- History of childrens on New Year in Moscow 06.jpg · Moscow Main Archive Department (Главархив Москвы) · CC BY 4.0 · [Source](https://commons.wikimedia.org/wiki/File:History_of_childrens_on_New_Year_in_Moscow_06.jpg) · [Licence terms](https://creativecommons.org/licenses/by/4.0) · Adapted for the documentary · Attribution: History of childrens on New Year in Moscow 06.jpg — Moscow Main Archive Department (Главархив Москвы) — https://commons.wikimedia.org/wiki/File:History\_of\_childrens\_on\_New\_Year\_in\_Moscow\_06.jpg — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0. Cropped and/or animated for this documentary. · Shots or cues: 0539
+- Globus-1935-05-Pavel-Postyshev-foto.jpg · Unknown (Globus magazine, 1935) · Public domain · [Source](https://commons.wikimedia.org/wiki/File:Globus-1935-05-Pavel-Postyshev-foto.jpg) · Adapted for the documentary · Shots or cues: 0541
+- Former Hammerstein's Olympia, Times Square.jpg · Detroit Publishing Co. · Public domain · [Source](https://commons.wikimedia.org/wiki/File:Former_Hammerstein%27s_Olympia,_Times_Square.jpg) · Adapted for the documentary · Shots or cues: 0651
+- Greenwich time ball 2014.jpg · Stanislav Kozlovskiy · CC BY-SA 4.0 · [Source](https://commons.wikimedia.org/wiki/File:Greenwich_time_ball_2014.jpg) · [Licence terms](https://creativecommons.org/licenses/by-sa/4.0) · Adapted for the documentary · Attribution: Greenwich time ball 2014.jpg — Stanislav Kozlovskiy — https://commons.wikimedia.org/wiki/File:Greenwich\_time\_ball\_2014.jpg — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0. Cropped and/or animated for this documentary. This adaptation remains subject to the indicated ShareAlike licence. · Shots or cues: 0666
+- Mykola Leontovych.jpg · Unknown author · Public domain · [Source](https://commons.wikimedia.org/wiki/File:Mykola_Leontovych.jpg) · Adapted for the documentary · Shots or cues: 0704
+- Carnegiehall 1910.jpg · Unknown author · Public domain · [Source](https://commons.wikimedia.org/wiki/File:Carnegiehall_1910.jpg) · Adapted for the documentary · Shots or cues: 0709
+
+## Music
+
+- The Sleeping Prophet · Jesse Gallagher · YouTube Audio Library (attribution not required) · [Audio Library (search by title)](https://www.youtube.com/audiolibrary) · [Licence terms](https://support.google.com/youtube/answer/3376882?hl=en) · Adapted for the documentary · Shots or cues: MUSIC_001, MUSIC_002
+- Tratak · Jesse Gallagher · YouTube Audio Library (attribution not required) · [Audio Library (search by title)](https://www.youtube.com/audiolibrary) · [Licence terms](https://support.google.com/youtube/answer/3376882?hl=en) · Adapted for the documentary · Shots or cues: MUSIC_003
+- Hark! The Herald Angels Sing · The Westerlies · YouTube Audio Library · [Audio Library (search by title)](https://www.youtube.com/audiolibrary) · [Licence terms](https://support.google.com/youtube/answer/3376882) · Adapted for the documentary · Shots or cues: MUSIC_004
+- Silent Night · Blue Deer Studio · YouTube Audio Library · [Audio Library (search by title)](https://www.youtube.com/audiolibrary) · [Licence terms](https://support.google.com/youtube/answer/3376882) · Adapted for the documentary · Shots or cues: MUSIC_005
+- We Three Kings · Blue Deer Studio · YouTube Audio Library · [Audio Library (search by title)](https://www.youtube.com/audiolibrary) · [Licence terms](https://support.google.com/youtube/answer/3376882) · Adapted for the documentary · Shots or cues: MUSIC_006
+- Joy to the World · The Westerlies · YouTube Audio Library · [Audio Library (search by title)](https://www.youtube.com/audiolibrary) · [Licence terms](https://support.google.com/youtube/answer/3376882) · Adapted for the documentary · Shots or cues: MUSIC_007
+- Deck The Halls (Indie Mix) · Blue Deer Studio · YouTube Audio Library · [Audio Library (search by title)](https://www.youtube.com/audiolibrary) · [Licence terms](https://support.google.com/youtube/answer/3376882) · Adapted for the documentary · Shots or cues: MUSIC_008
+- String The Lights · Blue Deer Studio · YouTube Audio Library · [Audio Library (search by title)](https://www.youtube.com/audiolibrary) · [Licence terms](https://support.google.com/youtube/answer/3376882) · Adapted for the documentary · Shots or cues: MUSIC_009
+- Season Of Giving · Blue Deer Studio · YouTube Audio Library · [Audio Library (search by title)](https://www.youtube.com/audiolibrary) · [Licence terms](https://support.google.com/youtube/answer/3376882) · Adapted for the documentary · Shots or cues: MUSIC_010
+- Under The Tree · Blue Deer Studio · YouTube Audio Library · [Audio Library (search by title)](https://www.youtube.com/audiolibrary) · [Licence terms](https://support.google.com/youtube/answer/3376882) · Adapted for the documentary · Shots or cues: MUSIC_011
+- Still, Still, Still · The Westerlies · YouTube Audio Library · [Audio Library (search by title)](https://www.youtube.com/audiolibrary) · [Licence terms](https://support.google.com/youtube/answer/3376882) · Adapted for the documentary · Shots or cues: MUSIC_012
+- Silent Night (Indie Mix) · Blue Deer Studio · YouTube Audio Library · [Audio Library (search by title)](https://www.youtube.com/audiolibrary) · [Licence terms](https://support.google.com/youtube/answer/3376882) · Adapted for the documentary · Shots or cues: MUSIC_013
+- Winter Solstice · Blue Deer Studio · YouTube Audio Library · [Audio Library (search by title)](https://www.youtube.com/audiolibrary) · [Licence terms](https://support.google.com/youtube/answer/3376882) · Adapted for the documentary · Shots or cues: MUSIC_014
+- The First Noel (Indie Mix) · Blue Deer Studio · YouTube Audio Library · [Audio Library (search by title)](https://www.youtube.com/audiolibrary) · [Licence terms](https://support.google.com/youtube/answer/3376882) · Adapted for the documentary · Shots or cues: MUSIC_015
+- Unwrapping Memories · Blue Deer Studio · YouTube Audio Library · [Audio Library (search by title)](https://www.youtube.com/audiolibrary) · [Licence terms](https://support.google.com/youtube/answer/3376882) · Adapted for the documentary · Shots or cues: MUSIC_016
+- Auld Lang Syne · The Westerlies · YouTube Audio Library · [Audio Library (search by title)](https://www.youtube.com/audiolibrary) · [Licence terms](https://support.google.com/youtube/answer/3376882) · Adapted for the documentary · Shots or cues: MUSIC_017
+- Carol Of The Bells · Blue Deer Studio · YouTube Audio Library · [Audio Library (search by title)](https://www.youtube.com/audiolibrary) · [Licence terms](https://support.google.com/youtube/answer/3376882) · Adapted for the documentary · Shots or cues: MUSIC_018
+
+## Sound effects
+
+- BELL.wav · kgeshev · CC0 1.0 Universal · [Source](https://freesound.org/people/kgeshev/sounds/378799/) · [Licence terms](https://creativecommons.org/publicdomain/zero/1.0/) · Adapted for the documentary · Shots or cues: SFX_001
+- Popping the cork off a champagne bottle · Kate\_is\_yellow · CC0 1.0 Universal · [Source](https://freesound.org/people/Kate_is_yellow/sounds/708201/) · [Licence terms](https://creativecommons.org/publicdomain/zero/1.0/) · Adapted for the documentary · Shots or cues: SFX_165
+- slap.wav · agglow · CC0 1.0 Universal · [Source](https://freesound.org/people/agglow/sounds/706382/) · [Licence terms](https://creativecommons.org/publicdomain/zero/1.0/) · Adapted for the documentary · Shots or cues: SFX_166
+
+## Fonts
+
+- Manrope · The Manrope Project Authors · SIL Open Font License 1.1 · [Source](http://scripts.sil.org/OFL) · [Licence terms](http://scripts.sil.org/OFL) · Shots or cues: titles
+
+Stories sources: new-year-and-christmas-en / a611fe3c4cc9ff4166205380675e08b565463c580b43a8c109d87eef6c5d71f5
